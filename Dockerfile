@@ -1,5 +1,5 @@
 # HireOps in a container. The AI model runs in its own container (see docker-compose.yml).
-FROM python:3.12-slim
+FROM python:3.13-slim
 WORKDIR /app
 # Install the latest security fixes for the Linux packages in the base image, then delete the download cache to keep the image small
 RUN apt-get update && apt-get upgrade -y && rm -rf /var/lib/apt/lists/*
